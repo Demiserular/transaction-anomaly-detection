@@ -2,7 +2,7 @@
 
 A production-ready fraud detection system for fintech payment transactions. Built with Python, featuring unsupervised machine learning models, advanced feature engineering, and production feedback loop simulation.
 
-## 🎯 What This Does
+##  What This Does
 
 Detects fraudulent payment transactions using unsupervised machine learning. The system:
 - **Generates** realistic synthetic payment data with embedded fraud patterns
@@ -11,7 +11,7 @@ Detects fraudulent payment transactions using unsupervised machine learning. The
 - **Calibrates** decision thresholds for business requirements
 - **Simulates** a production fraud investigation workflow
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Installation
 
@@ -32,7 +32,7 @@ python main.py
 
 The system will run through all 7 steps and show you detailed progress. Takes ~2-3 minutes.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 transaction-anomaly-detection/
@@ -80,14 +80,14 @@ Both use sklearn Pipelines with RobustScaler preprocessing.
 ### 5. Feedback Loop Simulation (`main.py`)
 Simulates production usage by reviewing top 100 alerts
 
-## � Expected Performance
+##  Expected Performance
 
 - **Precision-Recall AUC**: 0.70 - 0.90
 - **Recall**: 85% (via threshold calibration)
 - **False Positive Rate**: < 10%
 - **Top 100 Alert Precision**: 50-60%
 
-## 💡 Usage Examples
+##  Usage Examples
 
 ### Basic Usage
 ```python
@@ -123,7 +123,7 @@ model = detector.train_isolation_forest(
 )
 ```
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Python** 3.8+
 - **pandas** - Data manipulation
@@ -131,15 +131,15 @@ model = detector.train_isolation_forest(
 - **scikit-learn** - Machine learning
 - **matplotlib** - Visualization
 
-## 📝 Key Features
+##  Key Features
 
-✅ **Modular Design**: Clean separation of concerns  
-✅ **Production-Ready**: sklearn Pipelines for deployment  
-✅ **Well-Documented**: Comments explain the "why", not just the "what"  
-✅ **Reproducible**: Fixed random seeds throughout  
-✅ **Tested**: Each module can be run independently  
+- **Modular Design**: Clean separation of concerns  
+- **Production-Ready**: sklearn Pipelines for deployment  
+- **Well-Documented**: Comments explain the "why", not just the "what"  
+- **Reproducible**: Fixed random seeds throughout  
+- **Tested**: Each module can be run independently  
 
-## 🧪 Testing Individual Modules
+##  Testing Individual Modules
 
 Each module can be tested standalone:
 
@@ -157,7 +157,7 @@ python -m src.model_trainer
 python -m src.evaluator
 ```
 
-## 🎓 Learning Resources
+##  Learning Resources
 
 This project demonstrates:
 - Unsupervised anomaly detection
@@ -166,19 +166,11 @@ This project demonstrates:
 - Model calibration for business metrics
 - Production ML pipeline design
 
-Great for:
-- Portfolio projects
-- Interview preparation (SDET/MLE roles)
-- Learning fraud detection techniques
 
-## 📄 License
+
+## License
 
 MIT License - Free to use for educational and commercial purposes.
 
-## 👤 Author
 
-Built by a Senior ML Engineer specializing in Fintech fraud detection.
-
----
-
-**Note**: Uses synthetic data for demonstration. For production, integrate with real transaction feeds and implement continuous monitoring.
+**Important Note**: Uses synthetic data for demonstration. For production, integrate with real transaction feeds and implement continuous monitoring.

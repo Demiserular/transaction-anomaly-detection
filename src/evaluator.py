@@ -117,7 +117,7 @@ class Evaluator:
         elif fpr < 0.20:
             print("   -> Acceptable FPR Done:")
         else:
-            print("   -> High FPR - might overwhelm fraud team ⚠️")
+            print("   -> High FPR - might overwhelm fraud team (Warning)")
         
         return optimal_threshold, metrics
     
